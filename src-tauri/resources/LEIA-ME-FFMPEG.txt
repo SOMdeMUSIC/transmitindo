@@ -1,0 +1,4 @@
+O binário ffmpeg.exe (106 MB) não vai no repositório porque passa do limite de arquivo do GitHub.
+Ele já vai dentro do instalador da Release V1.0.9.
+Para compilar do código-fonte, coloque um ffmpeg.exe compatível nesta pasta (src-tauri/resources/) antes do build.
+Licença do FFmpeg: veja FFMPEG-LICENSE.txt nesta pasta.
