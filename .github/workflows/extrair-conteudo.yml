@@ -1,0 +1,11 @@
+name: Extrair conteudo
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  extrair:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: mkdir -p extraido && unzip -o TRANSMITINDO-V1.0.9-GITHUB.zip -d extraido && cp -a extraido/TRANSMITINDO-V1.0.9-GITHUB/. . && rm -rf extraido && git config user.name "github-actions[bot]" && git config user.email "github-actions[bot]@users.noreply.github.com" && git add -A && git status --short && git commit -m "Adicionar conteudo TRANSMITINDO v1.0.9 com README e imagens" && git push
