@@ -1,19 +1,19 @@
-; TRANSMITINDO V1.0.9 - instalador proprio, sem console, sem reiniciar
+; TRANSMITINDO V1.0.10 - instalador proprio, sem console, sem reiniciar
 Unicode True
 Name "TRANSMITINDO"
-OutFile "dist-instalador\TRANSMITINDO-V1.0.9-Setup.exe"
+OutFile "dist-instalador\TRANSMITINDO-V1.0.10-Setup.exe"
 InstallDir "$LOCALAPPDATA\Programs\TRANSMITINDO"
 RequestExecutionLevel user
 SetCompressor lzma
 SetCompressorDictSize 8
 Icon "src-tauri\icons\icon.ico"
 UninstallIcon "src-tauri\icons\icon.ico"
-VIProductVersion "1.0.9.0"
+VIProductVersion "1.0.10.0"
 VIAddVersionKey "ProductName" "TRANSMITINDO"
 VIAddVersionKey "CompanyName" "André Lima"
 VIAddVersionKey "LegalCopyright" "Criado por: André Lima - Salvador - BA - Brasil"
-VIAddVersionKey "FileDescription" "TRANSMITINDO V1.0.9"
-VIAddVersionKey "FileVersion" "1.0.9.0"
+VIAddVersionKey "FileDescription" "TRANSMITINDO V1.0.10"
+VIAddVersionKey "FileVersion" "1.0.10.0"
 !define MUI_FORCECLASSICCONTROLS
 !include "MUI2.nsh"
 !include "nsDialogs.nsh"
@@ -152,7 +152,7 @@ Section "Instalar"
   File "src-tauri\resources\FFMPEG-LICENSE.txt"
   SetOutPath "$INSTDIR"
   File "LICENSE"
-  File "LEIA-ME-V1.0.9.txt"
+  File "LEIA-ME-V1.0.10.txt"
   SetOutPath "$INSTDIR\scrcpy-bin"
   File /r "payload\motor\*.*"
   SetOutPath "$INSTDIR"
@@ -176,8 +176,8 @@ Section "Instalar"
   CreateShortcut "$SMPROGRAMS\TRANSMITINDO\TRANSMITINDO.lnk" "$INSTDIR\TRANSMITINDO.exe" "" "$INSTDIR\TRANSMITINDO.exe" 0
   CreateShortcut "$SMPROGRAMS\TRANSMITINDO\Desinstalar TRANSMITINDO.lnk" "$INSTDIR\Desinstalar.exe"
   WriteUninstaller "$INSTDIR\Desinstalar.exe"
-  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\TRANSMITINDO" "DisplayName" "TRANSMITINDO V1.0.9"
-  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\TRANSMITINDO" "DisplayVersion" "1.0.9"
+  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\TRANSMITINDO" "DisplayName" "TRANSMITINDO V1.0.10"
+  WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\TRANSMITINDO" "DisplayVersion" "1.0.10"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\TRANSMITINDO" "Publisher" "André Lima"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\TRANSMITINDO" "UninstallString" "$INSTDIR\Desinstalar.exe"
   WriteRegStr HKCU "Software\Microsoft\Windows\CurrentVersion\Uninstall\TRANSMITINDO" "DisplayIcon" "$INSTDIR\TRANSMITINDO.exe"

@@ -12,7 +12,7 @@ function renderHeader(extra = {}) {
     colorMode: 'dark', onColorModeChange: vi.fn(),
     binaryStatus: { found: true, message: 'ok' },
     onDownload: vi.fn(), onSetPath: vi.fn(), onResetPath: vi.fn(),
-    isDownloading: false, downloadProgress: 0, version: '1.0.9',
+    isDownloading: false, downloadProgress: 0, version: '1.0.10',
     sessionMode: 'mirror', onSessionMode: vi.fn(),
     isRunning: false, onStart: vi.fn(), onStop: vi.fn(),
     onRefreshDevices: vi.fn(), onUsb: vi.fn(), onWireless: vi.fn(), onPair: vi.fn(),
@@ -35,7 +35,7 @@ describe('interface profissional (padrão Photoshop/Vegas)', () => {
   it('barra de título com nome, versão e assinatura; motor pronto e idioma', () => {
     renderHeader();
     expect(screen.getByText('TRANSMITINDO')).toBeTruthy();
-    expect(screen.getByText('V1.0.9')).toBeTruthy();
+    expect(screen.getByText('V1.0.10')).toBeTruthy();
     expect(screen.getAllByText(/Criado por: André Lima/).length).toBeGreaterThan(0);
     expect(screen.getByText(/MOTOR PRONTO|ENGINE READY/i)).toBeTruthy();
   });
@@ -67,7 +67,7 @@ describe('interface profissional (padrão Photoshop/Vegas)', () => {
     const css = readFileSync('src/index.css', 'utf8');
     expect(css).toContain('--pro-panel');
     expect(css).not.toContain('tx-backdrop');
-    // V1.0.9 fidelidade a previa: grafite+azul padrao, console visivel
+    // V1.0.10 fidelidade a previa: grafite+azul padrao, console visivel
     expect(css).toContain("[data-theme='grafite'] { --primary: #2f7fd0");
     expect(css).toContain('.tx-painel-console .force-dark { height: 118px');
     const hook = readFileSync('src/hooks/useScrcpy.ts', 'utf8');

@@ -10,24 +10,24 @@
     height:100vh; overflow:hidden; color:#fff; user-select:none; -webkit-user-select:none;
     font-family:"Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     background:
-      radial-gradient(640px 380px at 50% 30%, rgba(52,211,153,.14), transparent 65%),
-      radial-gradient(520px 320px at 82% 88%, rgba(212,175,55,.12), transparent 65%),
+      radial-gradient(640px 380px at 50% 30%, rgba(37,99,235,.20), transparent 65%),
+      radial-gradient(520px 320px at 82% 88%, rgba(147,51,234,.16), transparent 65%),
       linear-gradient(160deg,#151517,#030303 72%);
     display:flex; flex-direction:column; align-items:center; justify-content:center; gap:18px;
   }
   .anel { position:relative; width:168px; height:168px; display:flex; align-items:center; justify-content:center; }
-  .anel::before,.anel::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(52,211,153,.35);animation:onda 2.4s ease-out infinite;}
+  .anel::before,.anel::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(56,189,248,.40);animation:onda 2.4s ease-out infinite;}
   .anel::after{animation-delay:1.2s;}
   @keyframes onda{0%{transform:scale(.72);opacity:.9}100%{transform:scale(1.18);opacity:0}}
-  .anel img{width:118px;height:118px;object-fit:contain;filter:drop-shadow(0 10px 28px rgba(0,0,0,.65));}
+  .anel img{width:172px;height:172px;object-fit:contain;filter:drop-shadow(0 10px 28px rgba(0,0,0,.65));}
   h1{font-size:40px;font-weight:900;font-style:italic;letter-spacing:.02em;text-transform:uppercase;
      background:linear-gradient(180deg,#fff,#c9c9cf);-webkit-background-clip:text;background-clip:text;color:transparent;}
   .frase{font-size:12px;font-weight:700;letter-spacing:.32em;text-transform:uppercase;color:#a1a1aa;}
   .barra{width:320px;height:10px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);overflow:hidden;box-shadow:inset 0 2px 6px rgba(0,0,0,.6);}
   .barra i{display:block;height:100%;width:38%;border-radius:999px;
-    background:linear-gradient(90deg,#059669,#34d399,#d4af37);animation:corre 1.5s ease-in-out infinite;}
+    background:linear-gradient(90deg,#2563eb,#38bdf8,#9333ea);animation:corre 1.5s ease-in-out infinite;}
   @keyframes corre{0%{transform:translateX(-110%)}100%{transform:translateX(300%)}}
-  .estado{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#34d399;}
+  .estado{font-size:12px;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:#38bdf8;}
   .versao{position:absolute;bottom:44px;font-size:12px;font-weight:900;letter-spacing:.3em;color:#d4d4d8;}
   .assinatura{position:absolute;bottom:22px;font-size:10px;color:#71717a;letter-spacing:.06em;}
 </style>
@@ -38,7 +38,7 @@
   <div class="frase">Espelhar e controlar seu celular</div>
   <div class="barra"><i></i></div>
   <div class="estado" id="estado">Preparando a transmissão…</div>
-  <div class="versao" id="version-text">V1.0.9</div>
+  <div class="versao" id="version-text">V1.0.10</div>
   <div class="assinatura">Criado por: André Lima - Salvador - BA - Brasil</div>
 <script>
   // A abertura aparece primeiro e fica na tela, conferindo de verdade se o

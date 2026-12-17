@@ -1,6 +1,6 @@
 [package]
 name = "transmitindo"
-version = "1.0.9"
+version = "1.0.10"
 authors = ["André Lima"]
 description = "TRANSMITINDO — espelhar e controlar Android no computador"
 edition = "2021"

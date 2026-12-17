@@ -78,7 +78,7 @@ function App() {
     kind: 'info'
   });
 
-  const [appVersion, setAppVersion] = useState("1.0.9");
+  const [appVersion, setAppVersion] = useState("1.0.10");
   const [abaAparelhos, setAbaAparelhos] = useState<'usb' | 'wireless'>('usb');
   const [abaConsole, setAbaConsole] = useState<'console' | 'relatorio'>('console');
   const atalhosRef = useRef<HTMLDivElement>(null);

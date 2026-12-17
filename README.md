@@ -2,7 +2,7 @@
   <img src="docs/imagens/logo-transparente.png" width="180" alt="Logo TRANSMITINDO">
 </p>
 
-<h1 align="center">TRANSMITINDO V1.0.9</h1>
+<h1 align="center">TRANSMITINDO V1.0.10</h1>
 
 <p align="center">
   <strong>Espelhe e controle seu celular Android no computador, por cabo USB ou Wi-Fi.</strong><br>
@@ -18,7 +18,7 @@
 ## Baixar e instalar (Windows)
 
 1. Abra a aba **Releases** deste repositório.
-2. Baixe **TRANSMITINDO-V1.0.9-Setup.exe**.
+2. Baixe **TRANSMITINDO-V1.0.10-Setup.exe**.
 3. Abra o instalador e siga em português. Se já tiver uma versão instalada, escolha **Continuar de onde está**: suas escolhas e gravações continuam, e o instalador fecha o programa sozinho se ele estiver aberto.
 4. No celular, ative a **Depuração USB** (Configurações → Opções do desenvolvedor), conecte o cabo e toque em **Permitir** quando o celular perguntar.
 

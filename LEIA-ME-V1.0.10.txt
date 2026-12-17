@@ -1,0 +1,17 @@
+TRANSMITINDO V1.0.10
+Criado por: André Lima - Salvador - BA - Brasil
+
+O QUE MUDOU NESTA VERSÃO (logo nova)
+- Logo nova escolhida por você: celular com as ondas azuis e
+  roxas, sem o play — na abertura, no ícone do programa, nos
+  atalhos, na bandeja, no instalador, no site e no GitHub.
+- Nenhuma função foi retirada nem escondida: espelhar e
+  controlar por USB ou Wi-Fi, som, gravação, câmera e segunda
+  tela continuam iguais.
+
+COMO INSTALAR
+1. Extraia o ZIP (os arquivos já caem dentro da pasta dele).
+2. Abra TRANSMITINDO-V1.0.10-Setup.exe.
+3. Se já tiver uma versão instalada, escolha "Continuar de onde
+   está": suas escolhas e gravações continuam. Se o programa
+   estiver aberto, o instalador fecha ele sozinho antes.
